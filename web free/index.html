@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Tải mod skin Liên Quân Mobile miễn phí. Chọn tướng và skin yêu thích." />
+    <title>PminMod | Tải Mod Skin</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <video class="bg-video" autoplay muted loop>
+        <source src="https://pminmod.site/taimodpmin/bg/arlec.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <div class="header">
+            <h1>🎮 Tải Mod Skin Liên Quân</h1>
+            <p>Chọn tướng để xem danh sách skin có sẵn</p>
+        </div>
+        <div class="stats">
+            📊 Tổng số tướng: <strong id="totalHeroes">0</strong> | Tổng số skin: <strong id="totalSkins">0</strong> | 👁️ Lượt truy cập: <strong id="visitCount">0</strong> | ⬇️ Lượt tải: <strong id="downloadCount">0</strong>
+        </div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 Tìm kiếm theo tên skin... (vd: nakroth, bạch diện, murad)">
+        </div>
+        <div class="hero-grid" id="heroGrid"></div>
+    </div>
+
+    <div class="modal" id="skinModal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle">Danh sách Skin</h2>
+            </div>
+            <div class="skin-grid" id="skinGrid"></div>
+        </div>
+    </div>
+
+    <div id="noticePopup" class="popup-overlay">
+  <div class="popup-box">
+    <div class="popup-header">
+      📢 THÔNG BÁO
+      <span class="popup-close" onclick="closePopup()">✖</span>
+    </div>
+
+    <div class="popup-content">
+      <p>🔥 Web vừa cập nhật skin mới</p>
+      <p>⚠️ Một số link tải đang được hoàn thiện</p>
+      <p>✅ Hỗ trợ tải file .zip trực tiếp</p>
+      <p>🎮 Giao diện Dark Gaming</p>
+    </div>
+
+    <button class="popup-btn" onclick="closePopup()">Đã hiểu</button>
+  </div>
+</div>
+
+    <!-- Popup đăng ký kênh -->
+    <div class="subscribe-popup" id="subscribePopup">
+        <div class="subscribe-content">
+            <h2>🎮 Hỗ trợ kênh để có thêm mod mới!</h2>
+            <p>Vui lòng <strong>ĐĂNG KÝ KÊNH</strong> và <strong>LIKE VIDEO</strong> để hỗ trợ chúng tôi tiếp tục phát triển mod miễn phí 💖</p>
+            <a href="#" class="subscribe-btn" id="subscribeBtn"> 📺 Đăng ký kênh ngay </a>
+            <div class="countdown" id="countdown" style="display:none;">5</div>
+            <button class="download-ready-btn" id="downloadReadyBtn" style="display:none;"> ⬇️ TẢI XUỐNG NGAY </button>
+            <p style="margin-top: 20px; font-size: 14px; opacity: 0.9;"> Cảm ơn bạn đã ủng hộ! ❤️ </p>
+        </div>
+    </div>
+    <script src="data.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
